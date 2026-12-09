@@ -1,7 +1,7 @@
 # GAME_PROGRAM-EXP-6
 # AI Random Roam with Chase - Unreal Engine
-## NAME : MOHAMED NIZAMUDDIN A
-## REG NO: 212224040194
+## NAME : VISHAL S B
+## REG NO: 212225220121
 
 ##  Aim
 To create an AI character in Unreal Engine that roams randomly within a NavMesh area and chases the player when they come within a certain range, using Behavior Trees, Blackboard, and AI Perception.
